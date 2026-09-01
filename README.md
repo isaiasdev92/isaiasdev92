@@ -1,7 +1,6 @@
 <p align="center">
       <img width="100%" alt="github-banner" src="https://github.com/user-attachments/assets/a647c6f3-a233-4adc-a27c-ddfc2973ed1b" />
 </p>
-
 <p align="center">
   Senior Software Engineer focused on <strong>.NET</strong>, <strong>Flutter</strong> and <strong>Angular</strong>, building reliable backend, mobile and web solutions for real production environments.
 </p>
@@ -13,6 +12,10 @@
   &nbsp;
   <a href="https://www.linkedin.com/in/isadev01/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/AppAmbit">
+    <img src="https://img.shields.io/badge/AppAmbit-181717?style=for-the-badge&logo=github&logoColor=white" alt="AppAmbit GitHub Organization" />
   </a>
 </p>
 
@@ -154,3 +157,4 @@ Clean Architecture, maintainable application boundaries, cloud integrations, off
 - Healthcare and industrial software
 - Cloud and third-party integrations
 - Production support and technical problem solving
+
