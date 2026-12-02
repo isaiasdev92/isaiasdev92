@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="[https://jesusmarquezdev.vercel.app](https://jesusmarquezdev.vercel.app/en?utm_source=github&utm_medium=profile)">
+  <a href="https://jesusmarquezdev.vercel.app/en?utm_source=github&utm_medium=profile">
     <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   &nbsp;
